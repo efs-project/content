@@ -39,7 +39,9 @@ scripts/validate-manifests.mjs
 
 Dataset files stay beside their manifest for now. That keeps the current seeder path-compatible and avoids churn.
 
-`root/README.md` is the page a visitor meets first. It names three files to open straight from the root, each a copy of a file in a dataset: `cypherpunks-manifesto.md` (`cypherpunk-canon/cypherpunks-manifesto-full.md`), `snake.html` (`web-games/snake.html`) and `pale-blue-dot.png` (`media/pale-blue-dot.png`). A deployment that publishes the page should publish those three beside it.
+`root/wiki.md` is the page a visitor meets first. It names three files to open straight from the root: `cypherpunks-manifesto.md` and `tiny-yurts.html`, each a link to the file in its dataset (`cypherpunk-canon/cypherpunks-manifesto-full.md`, `web-games/tiny-yurts.html`), one file shown in two places, and `pale-blue-dot.png` (`media/pale-blue-dot.png`). A deployment that publishes the page should publish those three beside it.
+
+On EFS a folder's front page is named `wiki.md`. A dataset keeps its page as `README.md` in this repository, where GitHub shows it; an importer publishes it under the name `wiki.md`.
 
 ## Writing for readers
 
