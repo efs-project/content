@@ -8,12 +8,13 @@ This repository is the portable content source for EFS demos and chain deploymen
 
 | Dataset | Anchor | Files | Bytes | Description |
 |---|---:|---:|---:|---|
-| [Web Games](./datasets/web-games/) | `/games` | 16 | 417483 | Single-file HTML5 games, playable in a sandboxed iframe. |
+| [Web Games](./datasets/web-games/) | `/games` | 16 | 419016 | Single-file HTML5 games that play in the page. |
 | [Crypto Whitepapers](./datasets/crypto-whitepapers/) | `/whitepapers` | 43 | 15079829 | Major cryptocurrency whitepapers and reference notes. |
 | [Ethereum Standards](./datasets/ethereum-eips/) | `/standards` | 16 | 354321 | Landmark Ethereum standards (EIPs/ERCs), public domain under CC0. |
-| [Cypherpunk Canon](./datasets/cypherpunk-canon/) | `/cypherpunk` | 27 | 23476165 | A reading shelf of 22 cypherpunk works: nine short classics in full, three books as PDFs, and links to the rest. |
+| [Cypherpunk Canon](./datasets/cypherpunk-canon/) | `/cypherpunk` | 27 | 23477420 | A reading shelf of 22 cypherpunk works: nine short classics in full, three books as PDFs, and links to the rest. |
 | [Ethereum History](./datasets/history/) | `/history` | 12 | 114224 | Ethereum's story in its own words: the announcement, Devcon 0, launch, the DAO, the Merge. |
 | [Media](./datasets/media/) | `/media` | 7 | 1312174 | Public-domain images about archives that outlast their medium: Pale Blue Dot, the Voyager Golden Record, the Ethereum diamond. |
+| [Humanode Community Library](./datasets/humanode-library/) | `/humanode` | 17 | 11252 | Project cards, getting-started guides and three front pages about Humanode. |
 
 `catalog.json` is the machine-readable table of contents. Each dataset folder owns its own `manifest.json`, a visitor-facing `README.md` (published as the folder's Overview), curator notes in `CURATION.md`, and its source files.
 
@@ -25,6 +26,9 @@ datasets/<dataset>/
   manifest.json  Chain-neutral seed manifest.
   *              Files to pin and deploy.
 
+root/
+  README.md      The welcome page for the root of a deployment.
+
 deployments/
   README.md      Where chain-specific deployment outputs will live.
 
@@ -34,6 +38,12 @@ scripts/validate-manifests.mjs
 ```
 
 Dataset files stay beside their manifest for now. That keeps the current seeder path-compatible and avoids churn.
+
+`root/README.md` is the page a visitor meets first. It names three files to open straight from the root, each a copy of a file in a dataset: `cypherpunks-manifesto.md` (`cypherpunk-canon/cypherpunks-manifesto-full.md`), `snake.html` (`web-games/snake.html`) and `pale-blue-dot.png` (`media/pale-blue-dot.png`). A deployment that publishes the page should publish those three beside it.
+
+## Writing for readers
+
+A file a visitor opens talks about its subject. It does not explain how EFS stores, checks, links or runs a file; the client does that. No by-lines, disclaimers or hedges in reader's text: provenance, rights notes and curation go in `manifest.json` and `CURATION.md`. Other authors' texts get layout changes only, with their words unchanged.
 
 ## Manifests
 

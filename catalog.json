@@ -10,10 +10,10 @@
       "manifest": "datasets/web-games/manifest.json",
       "anchorPath": "/games",
       "fileCount": 16,
-      "bytes": 417483,
+      "bytes": 419016,
       "status": "deployable",
       "licensePosture": "CC0-1.0 and MIT; preserve in-file MIT notices",
-      "description": "Single-file HTML5 games, playable in a sandboxed iframe."
+      "description": "Single-file HTML5 games that play in the page."
     },
     {
       "id": "crypto-whitepapers",
@@ -46,7 +46,7 @@
       "manifest": "datasets/cypherpunk-canon/manifest.json",
       "anchorPath": "/cypherpunk",
       "fileCount": 27,
-      "bytes": 23476165,
+      "bytes": 23477420,
       "status": "deployable-mixed",
       "licensePosture": "local PDFs are CC BY-SA or public domain; the two manifestos are hosted in full (owner decision 2026-10-27); other works are CC0 link-only records",
       "description": "A reading shelf of 22 cypherpunk works: nine short classics in full, three books as PDFs, and links to the rest."
@@ -74,6 +74,18 @@
       "status": "deployable",
       "licensePosture": "public-domain images (NASA; a public-domain text logo with a trademark note), each with a CC0 about-card",
       "description": "Public-domain images about archives that outlast their medium: Pale Blue Dot, the Voyager Golden Record, the Ethereum diamond."
+    },
+    {
+      "id": "humanode-library",
+      "title": "Humanode Community Library",
+      "path": "datasets/humanode-library",
+      "manifest": "datasets/humanode-library/manifest.json",
+      "anchorPath": "/humanode",
+      "fileCount": 17,
+      "bytes": 11252,
+      "status": "deployable",
+      "licensePosture": "CC0-1.0; written for EFS",
+      "description": "Project cards, getting-started guides and three front pages about Humanode."
     }
   ]
 }
