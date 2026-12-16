@@ -1,6 +1,3 @@
-> This is a converted copy of the Matic Whitepaper v1.1, taken from the `README.md` of
-> https://github.com/maticnetwork/whitepaper, with its formatting cleaned up. The text is unchanged.
-
 # Matic Whitepaper
 
 Whitepaper Version 1.1

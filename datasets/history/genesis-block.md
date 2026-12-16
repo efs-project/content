@@ -2,10 +2,6 @@
 
 Block 0 of Ethereum mainnet: the starting state of the chain that launched as Frontier on 30 July 2015.
 
-The values below were read from Ethereum mainnet with the JSON-RPC call
-`eth_getBlockByNumber("0x0", false)` on 12 November 2026. Anyone can repeat the call against any
-full-history mainnet node and should get the same answers.
-
 | Field | Value |
 |---|---|
 | Block number | 0 |
@@ -28,8 +24,7 @@ on a different network.
 start of Unix time. The chain's real first moment is block 1, mined at 2015-07-30 15:26:28 UTC
 (timestamp `0x55ba4224`; its extra data reads `Geth/v1.0.0/linux/go1.4.2`).
 
-**Extra data.** These 32 bytes are not text and do not decode to anything readable. Ethereum's launch
-plan, set out in the blog post
+**Extra data.** These 32 bytes are not text. Ethereum's launch plan, set out in the blog post
 ["Final Steps"](https://blog.ethereum.org/2015/07/27/final-steps), was to generate the genesis block with
 a script whose `--extradata` argument was the hash of block 1,028,201 of the Ethereum testnet, a number
 chosen for being both prime and palindromic. Nobody could know that hash in advance, so nobody could have

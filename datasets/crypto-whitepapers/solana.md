@@ -4,9 +4,7 @@
 - **Paper:** *Solana: A new architecture for a high performance blockchain* (v0.8.13)
 - **Author:** Anatoly Yakovenko
 - **Year:** first drafted 2017; this version 2018
-- **Canonical source:** https://solana.com/solana-whitepaper.pdf
-- **File in this folder:** `solana.pdf` (byte-identical to the solana.com copy)
-- **Rights:** Published openly by Solana Labs; no explicit licence stated.
+- **Read:** [the paper](https://app.efs.eth.limo/explorer/whitepapers/solana.pdf)
 
 ## Summary
 

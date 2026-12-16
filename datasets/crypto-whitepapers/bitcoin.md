@@ -4,9 +4,7 @@
 - **Paper:** *Bitcoin: A Peer-to-Peer Electronic Cash System*
 - **Author:** Satoshi Nakamoto (pseudonym)
 - **Year:** 2008
-- **Canonical source:** https://bitcoin.org/bitcoin.pdf
-- **File in this folder:** `bitcoin.pdf` (9 pages; byte-identical to the bitcoin.org copy)
-- **Rights:** Published openly on bitcoin.org and universally mirrored; the paper itself carries no licence statement.
+- **Read:** [the paper](https://app.efs.eth.limo/explorer/whitepapers/bitcoin.pdf)
 
 ## Summary
 

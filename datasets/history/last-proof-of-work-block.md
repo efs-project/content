@@ -4,9 +4,6 @@ Block 15,537,393 was the last block of Ethereum mainnet produced by proof-of-wor
 difficulty crossed the Terminal Total Difficulty set for The Merge, so the next block, 15,537,394, was
 the first one proposed by a proof-of-stake validator on the Beacon Chain.
 
-The values below were read from Ethereum mainnet with the JSON-RPC call
-`eth_getBlockByNumber("0xed14f1", false)` on 12 November 2026.
-
 | Field | Value |
 |---|---|
 | Block number | 15,537,393 (`0xed14f1`) |
@@ -28,8 +25,8 @@ proof-of-work difficulty. The Terminal Total Difficulty was set at 58,750,000,00
 block's total difficulty, 58,750,003,716,598,352,816,469, was the first to reach it, which made it the
 terminal proof-of-work block.
 
-**Miner.** The block reward went to `0x829bd824b016326a401d083b33d092293333a830`, an address Etherscan
-labels "F2Pool Old", belonging to the F2Pool mining pool.
+**Miner.** The block reward went to `0x829bd824b016326a401d083b33d092293333a830`, an address of the
+F2Pool mining pool.
 
 **Extra data.** The 18 bytes decode as UTF-8 to **七彩神仙鱼** ("discus fish", literally "seven-coloured
 immortal fish"), followed by three bytes that are not text (`0x46 0x00 0x21`). The same five characters

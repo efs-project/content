@@ -204,7 +204,7 @@
       "name": "erc-4804.md",
       "contentType": "text/markdown",
       "title": "ERC-4804: Web3 URL to EVM Call Message Translation",
-      "description": "Defines web3:// URLs that resolve to EVM calls; EFS uses web3:// links to reference on-chain content.",
+      "description": "Defines web3:// URLs, which translate into calls to EVM contracts.",
       "tags": ["ethereum", "web3-url", "infrastructure", "storage"],
       "authors": ["Qi Zhou", "Chao Pi", "Sam Wilson"],
       "year": 2022,

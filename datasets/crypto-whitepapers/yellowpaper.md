@@ -3,12 +3,8 @@
 - **Project:** Ethereum
 - **Paper:** *Ethereum: A Secure Decentralised Generalised Transaction Ledger*
 - **Author:** Gavin Wood (original author); now maintained by Andrew Ashikhmin with contributions from many others
-- **Year:** 2014 (first edition); this copy is the Shanghai version `efc5f9a`, dated 2025-02-04
-- **Canonical source:** https://ethereum.github.io/yellowpaper/paper.pdf (built from https://github.com/ethereum/yellowpaper)
-- **File in this folder:** `yellowpaper.pdf` (byte-identical to the ethereum.github.io copy; built from commit
-  [`efc5f9a`](https://github.com/ethereum/yellowpaper/commit/efc5f9a1f356cba376c978eedb63cb0363c2aa85))
-- **Rights:** Licensed under [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
-  (CC BY-SA 4.0), as stated in the repository's [`LICENCE.md`](https://github.com/ethereum/yellowpaper/blob/master/LICENCE.md).
+- **Year:** 2014 (first edition); this edition is the Shanghai version of 4 February 2025
+- **Read:** [the paper](https://app.efs.eth.limo/explorer/whitepapers/yellowpaper.pdf)
 
 ## Summary
 

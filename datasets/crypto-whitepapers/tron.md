@@ -4,10 +4,7 @@
 - **Paper:** *TRON: Advanced Decentralized Blockchain Platform* (whitepaper version 2.1, for TRON protocol 4.8.0)
 - **Author:** TRON DAO (formerly the TRON Foundation)
 - **Year:** 2025 (version 2.1); version 2.0 is dated 10 December 2018
-- **Canonical source:** https://tron.network/static/doc/white_paper_v_2_1.pdf (version 2.0:
-  https://tron.network/static/doc/white_paper_v_2_0.pdf)
-- **File in this folder:** this card only (the whitepaper is linked above)
-- **Rights:** Published by TRON DAO; no explicit licence stated. Not hosted here; linked above.
+- **Read:** [version 2.1](https://tron.network/static/doc/white_paper_v_2_1.pdf) · [version 2.0](https://tron.network/static/doc/white_paper_v_2_0.pdf)
 
 ## Summary
 

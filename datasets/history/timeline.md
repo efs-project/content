@@ -1,8 +1,7 @@
 # Ethereum Timeline
 
-Key moments in Ethereum's history, from the whitepaper to today's upgrades. Each entry links to the
-original document stored on EFS where there is one. Dates are UTC; block numbers and times come from
-mainnet itself.
+Key moments in Ethereum's history, from the whitepaper to today's upgrades, with links to the documents
+of the time. Dates and times are UTC.
 
 ## 2013–2014: The idea
 
@@ -68,6 +67,5 @@ mainnet itself.
   PeerDAS so nodes can check blob data by sampling it.
   [EIP-7594: PeerDAS](https://app.efs.eth.limo/explorer/standards/eip-7594.md)
 
-For an overview of this folder, see
-[Ethereum History](https://app.efs.eth.limo/explorer/history). Upgrade dates and block numbers match
-ethereum.org's [history of Ethereum forks](https://ethereum.org/en/ethereum-forks/).
+For every upgrade in detail, see ethereum.org's
+[history of Ethereum forks](https://ethereum.org/en/ethereum-forks/).

@@ -47,3 +47,17 @@ The set covers the standards most developers recognize (tokens, signing, fees, b
 abstraction), standards close to EFS's own design (EIP-712 typed signing, ERC-4804 `web3://` URLs,
 ERC-137 ENS, through which the app is served at efs.eth), and EIP-1 for the process. EIP-779 (DAO fork) and EIP-3675
 (The Merge) are kept in the `history` dataset, where they sit beside the events they describe.
+
+## Reader pass (2026-12-15)
+
+Before v1 was archived, `README.md` was rewritten as a reading guide (start here, then groups by theme).
+The EIP and ERC files were not touched. Removed from the README, and recorded here:
+
+- "Every file here is the full text of the proposal as published in the ethereum/EIPs and ethereum/ERCs
+  repositories, including its header with authors, status and discussion links. The only change is that
+  relative links (to other EIPs, the licence and supporting assets) now point to absolute URLs, so they
+  work on their own. EIPs and ERCs are dedicated to the public domain under CC0." (See "Modifications"
+  and "Rights" above; each file keeps its own CC0 copyright line.)
+- The paragraph on tags, with links to the `tokens`, `signing`, `account-abstraction` and `core` tag views.
+- ERC-4804's note "EFS uses them to reference on-chain content". The same clause was dropped from the
+  ERC-4804 `description` in `manifest.json`. The reason ERC-4804 is in the set is under "Selection".

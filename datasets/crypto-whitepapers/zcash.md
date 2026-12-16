@@ -5,10 +5,7 @@
 - **Authors:** Eli Ben-Sasson, Alessandro Chiesa, Christina Garman, Matthew Green, Ian Miers, Eran Tromer,
   Madars Virza
 - **Year:** 2014 (IEEE Symposium on Security and Privacy 2014; extended version dated 18 May 2014)
-- **Canonical source:** http://zerocash-project.org/paper
-- **File in this folder:** `zerocash.pdf` (the authors' extended version, byte-identical to
-  http://zerocash-project.org/media/pdf/zerocash-extended-20140518.pdf)
-- **Rights:** The hosted file is the authors' extended version; the conference version (IEEE S&P 2014) is copyrighted by IEEE.
+- **Read:** [the paper](https://app.efs.eth.limo/explorer/whitepapers/zerocash.pdf)
 
 ## Summary
 

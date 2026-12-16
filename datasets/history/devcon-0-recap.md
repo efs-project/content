@@ -2,14 +2,6 @@
 
 *George Hallam · 5 December 2014*
 
-> **Source:** <https://blog.ethereum.org/2014/12/05/devcon-0-recap>
->
-> Published on the Ethereum Foundation Blog on 5 December 2014. Devcon 0 ran from 24 to 28 November 2014 in Berlin. Converted to markdown for EFS: the author's text is unchanged, and site navigation, share buttons and footers are left out. Links are as originally published; some no longer work.
->
-> Devcon 0 in the Devcon Archive: <https://archive.devcon.org/devcon-0>. Photos in this copy load from blog.ethereum.org.
-
----
-
 ### Day 1 - Monday 24th Nov - ÐΞV: Mission and Processes
 
 The first day of ÐΞVcon-0 kicked off early at 7am with the Ethereum UK communications team arriving at the venue (Ethereum Dev UG’s workspace in Kreuzberg, Berlin) to set up the 4K high quality recording equipment and arrange the space for the event.

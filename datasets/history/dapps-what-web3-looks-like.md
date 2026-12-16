@@ -2,12 +2,6 @@
 
 *Gavin Wood · 17 April 2014*
 
-> **Source:** <https://gavwood.com/dappsweb3.html>
->
-> Gavin Wood's essay, first posted on 17 April 2014 and now hosted on his website. Converted to markdown for EFS: the author's text is unchanged.
-
----
-
 *Note: originally posted Wednesday, 17 April 2014 on gavofyork's blog Insights into a Modern World.*
 
 As we move into the future, we find increasing need for a zero-trust interaction system. Even pre-Snowden, we had realised that entrusting our information to arbitrary entities on the internet was fraught with danger. However, post-Snowden the argument plainly falls in the hand of those who believe that large organisations and governments routinely attempt to stretch and overstep their authority. Thus we realise that entrusting our information to organisations in general is a fundamentally broken model. The chance of an organisation not meddling with our data is merely the effort required minus their expected gains. Given they tend to have an income model that requires they know as much about people as possible the realist will realise that the potential for convert misuse is difficult to overestimate.
