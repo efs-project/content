@@ -22,7 +22,7 @@
       "manifest": "datasets/crypto-whitepapers/manifest.json",
       "anchorPath": "/whitepapers",
       "fileCount": 43,
-      "bytes": 15079829,
+      "bytes": 15075105,
       "status": "deployable",
       "licensePosture": "papers hosted as published by their projects or authors; most carry no licence (owner decision 2026-10-27: no licence field required for documents)",
       "description": "Major cryptocurrency whitepapers and reference notes."
@@ -34,7 +34,7 @@
       "manifest": "datasets/ethereum-eips/manifest.json",
       "anchorPath": "/standards",
       "fileCount": 16,
-      "bytes": 354321,
+      "bytes": 353856,
       "status": "deployable",
       "licensePosture": "CC0-1.0",
       "description": "Landmark Ethereum standards (EIPs/ERCs), public domain under CC0."
@@ -58,10 +58,10 @@
       "manifest": "datasets/history/manifest.json",
       "anchorPath": "/history",
       "fileCount": 12,
-      "bytes": 114224,
+      "bytes": 110470,
       "status": "deployable",
-      "licensePosture": "Ethereum Foundation blog posts and essays converted to markdown (no stated licence; hosted by owner decision 2026-10-27), EIPs under CC0, and EFS-authored cards (CC0)",
-      "description": "Ethereum's story in its own words: the announcement, Devcon 0, launch, the DAO, the Merge."
+      "licensePosture": "Ethereum Foundation blog posts and essays (no stated licence; hosted by owner decision 2026-10-27), EIPs under CC0, and EFS-authored cards (CC0). Sources in CURATION.md.",
+      "description": "Ethereum's story in its own documents: launch posts, the DAO and Merge specifications, and the blocks where mining began and ended."
     },
     {
       "id": "media",
@@ -70,10 +70,10 @@
       "manifest": "datasets/media/manifest.json",
       "anchorPath": "/media",
       "fileCount": 7,
-      "bytes": 1312174,
+      "bytes": 1310319,
       "status": "deployable",
-      "licensePosture": "public-domain images (NASA; a public-domain text logo with a trademark note), each with a CC0 about-card",
-      "description": "Public-domain images about archives that outlast their medium: Pale Blue Dot, the Voyager Golden Record, the Ethereum diamond."
+      "licensePosture": "Public-domain images (NASA; a public-domain text logo, also a trademark) with CC0 about-cards. Rights in CURATION.md and each manifest entry.",
+      "description": "Images on the theme of records that outlast their medium."
     },
     {
       "id": "humanode-library",
