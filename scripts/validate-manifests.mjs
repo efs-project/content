@@ -33,6 +33,16 @@ if (!Array.isArray(catalog.datasets)) {
   }
 }
 
+// A page drafted before an address is known says ADDRESS-MISSING in its place; it must not ship.
+for (const dir of ["root", "datasets"]) {
+  for (const rel of listFiles(path.join(repoRoot, dir))) {
+    if (!/\.(md|html)$/.test(rel)) continue;
+    if (readFileSync(path.join(repoRoot, dir, rel), "utf8").includes("ADDRESS-MISSING")) {
+      failures.push(`${dir}/${rel} still says ADDRESS-MISSING: fill in the real address first.`);
+    }
+  }
+}
+
 if (warnings.length > 0) {
   console.warn("Warnings:");
   for (const warning of warnings) console.warn(`  - ${warning}`);
