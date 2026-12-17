@@ -83,6 +83,13 @@ function validateDataset(dataset) {
   if (!isString(manifest.description)) warnings.push(`${label}: add manifest description.`);
 
   const files = Array.isArray(manifest.files) ? manifest.files : [];
+  if (manifest.anchorPath === "/") {
+    for (const entry of files) {
+      if (isString(entry.path) && /[\\/]/.test(entry.path)) {
+        failures.push(`${label}: a root dataset holds files at the root only: ${entry.path}`);
+      }
+    }
+  }
   const seen = new Set();
   let manifestBytes = 0;
   let missingLicenseCount = 0;
@@ -175,10 +182,11 @@ function isStringArray(value) {
 }
 
 function isSafeAnchorPath(value) {
+  // "/" is a root dataset: files at the root only (checked in validateDataset).
+  if (value === "/") return true;
   return (
     isString(value) &&
     value.startsWith("/") &&
-    value !== "/" &&
     !value.includes("//") &&
     value
       .split("/")

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "efs-content-manifest/v1",
+  "dataset": "v1-overview",
+  "title": "Overview",
+  "anchorPath": "/",
+  "description": "v1's front page at the root: the shelves and where to join in.",
+  "defaults": {
+    "contentType": "text/markdown"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "name": "README.md",
+      "license": "CC0-1.0",
+      "contentType": "text/markdown",
+      "title": "Ethereum File System",
+      "description": "The root's front page on v1 (the Overview tab).",
+      "author": "EFS contributors",
+      "year": 2026,
+      "source": "https://github.com/efs-project/content/tree/main/datasets/v1-overview"
+    }
+  ]
+}

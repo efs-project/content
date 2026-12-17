@@ -15,6 +15,7 @@ This repository is the portable content source for EFS demos and chain deploymen
 | [Ethereum History](./datasets/history/) | `/history` | 12 | 110470 | Ethereum's story in its own documents: launch posts, the DAO and Merge specifications, and the blocks where mining began and ended. |
 | [Media](./datasets/media/) | `/media` | 7 | 1310319 | Images on the theme of records that outlast their medium. |
 | [Humanode Community Library](./datasets/humanode-library/) | `/humanode` | 17 | 11252 | Project cards, getting-started guides and three front pages about Humanode. |
+| [Overview](./datasets/v1-overview/) | `/` | 1 | 756 | v1's front page at the root (README.md, the Overview tab). Root files only; the seeder runs it alone, never with --prune. |
 
 `catalog.json` is the machine-readable table of contents. Each dataset folder owns its own `manifest.json`, a visitor-facing `README.md` (published as the folder's Overview), curator notes in `CURATION.md`, and its source files.
 
