@@ -129,6 +129,8 @@ function validateDataset(dataset) {
       file !== "manifest.json" &&
       file !== "ADDRESSES.md" &&
       file !== "CURATION.md" &&
+      // v2's front page for the folder (the client-v2 importer prefers it to README.md); v1 doesn't publish it.
+      (file !== "wiki.md" || listed.has(file)) &&
       (file !== "README.md" || listed.has(file)),
   );
   if (dataset.fileCount !== files.length) warnings.push(`${label}: catalog fileCount ${dataset.fileCount} differs from manifest count ${files.length}.`);
