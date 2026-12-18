@@ -11,6 +11,7 @@
     {
       "path": "README.md",
       "name": "README.md",
+      "tags": ["system"],
       "contentType": "text/markdown",
       "title": "Media",
       "description": "The images at a glance, each with a link to its about-card.",

@@ -15,7 +15,7 @@
       "contentType": "text/markdown",
       "title": "Ethereum Standards",
       "description": "Overview of the collection: which standards are here and why they matter.",
-      "tags": ["ethereum", "overview"],
+      "tags": ["ethereum", "overview", "system"],
       "author": "EFS contributors",
       "source": "https://github.com/efs-project/content/tree/main/datasets/ethereum-eips"
     },

@@ -9,6 +9,7 @@
     {
       "path": "README.md",
       "name": "README.md",
+      "tags": ["system"],
       "license": "CC0-1.0",
       "title": "About the games",
       "description": "What is in the folder, where to start, each game's controls, and credits.",

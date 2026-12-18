@@ -15,7 +15,7 @@
       "contentType": "text/markdown",
       "title": "Ethereum History",
       "description": "Overview of the folder: what each document is, starting from the timeline.",
-      "tags": ["ethereum", "ethereum-history", "overview"],
+      "tags": ["ethereum", "ethereum-history", "overview", "system"],
       "author": "EFS contributors",
       "year": 2026,
       "source": "https://github.com/efs-project/content/tree/main/datasets/history"

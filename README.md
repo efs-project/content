@@ -63,7 +63,7 @@ Richer fields are additive. Prefer these names as the metadata grows:
 
 - `title` for human display names.
 - `description` for item summaries.
-- `tags` for browsing and filtering.
+- `tags` for browsing and filtering. A folder's `README.md` (its Overview) carries `system`, so the explorer shows it in the Overview tab and leaves it out of the file listing.
 - `authors`, `rightsHolder`, `license`, and `licenseUrl` for rights metadata.
 - `source` for upstream provenance.
 - `mirrors` for content-addressed or deployable retrieval URIs such as `ipfs://`, `ar://`, or `web3://`.

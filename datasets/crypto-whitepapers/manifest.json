@@ -12,7 +12,7 @@
       "contentType": "text/markdown",
       "title": "Crypto Whitepapers",
       "description": "A reading guide to the papers: where to start, then each paper by theme with its About page.",
-      "tags": ["overview"],
+      "tags": ["overview", "system"],
       "author": "EFS contributors",
       "source": "https://github.com/efs-project/content/tree/main/datasets/crypto-whitepapers"
     },

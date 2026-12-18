@@ -11,6 +11,7 @@
     {
       "path": "README.md",
       "name": "README.md",
+      "tags": ["system"],
       "license": "CC0-1.0",
       "contentType": "text/markdown",
       "title": "Ethereum File System",

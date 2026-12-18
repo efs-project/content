@@ -12,6 +12,7 @@
     {
       "path": "README.md",
       "name": "README.md",
+      "tags": ["system"],
       "contentType": "text/markdown",
       "title": "Cypherpunk Canon",
       "description": "The shelf at a glance: where to start, the classics in full, the books, and further reading.",
