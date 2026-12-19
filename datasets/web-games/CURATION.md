@@ -1,6 +1,6 @@
 # Web Games — curation notes
 
-How this set was chosen, its licences and sources. The visitor-facing intro is [`README.md`](./README.md), which is published as the folder's Overview.
+How this set was chosen, its licences and sources. The visitor-facing intro is [`README.md`](./README.md), which v1 publishes as the folder's Overview. v2's front page is [`wiki.md`](./wiki.md): it names no count and only Tiny Yurts, so it stays true while the public chain has one game or fifteen.
 
 A flat collection of **real, existing single-file HTML5 games**: each one is a webpage you drop into an `<iframe>` and play. This is the `/games` dataset for the Sepolia demo, alongside [`../crypto-whitepapers/`](../crypto-whitepapers/) and [`../cypherpunk-canon/`](../cypherpunk-canon/).
 

@@ -5,12 +5,7 @@
   - *Matic Whitepaper* (version 1.1): Jaynti Kanani, Sandeep Nailwal, Anurag Arjun. Published in the
     project's GitHub repository from June 2018; last revised March 2019.
   - *Matic Network* litepaper: an undated 5-page summary from about 2019 (no authors listed).
-- **Canonical sources:** https://github.com/maticnetwork/whitepaper (whitepaper);
-  https://www.allcryptowhitepapers.com/wp-content/uploads/2019/04/matic-litepaper.pdf (litepaper; a
-  third-party archive, as the project no longer hosts it)
-- **Files in this folder:** `matic-whitepaper.md` (whitepaper full text from the repository's `README.md`,
-  with formatting cleaned up) and `matic-litepaper.pdf` (byte-identical to the archive copy above)
-- **Rights:** Published in the Matic Network open-source repository; no explicit licence stated.
+- **Read:** [whitepaper](https://app.efs.eth.limo/explorer/whitepapers/matic-whitepaper.md) · [litepaper](https://app.efs.eth.limo/explorer/whitepapers/matic-litepaper.pdf)
 
 ## Summary
 

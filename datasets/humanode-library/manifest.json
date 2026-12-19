@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "efs-content-manifest/v1",
+  "dataset": "humanode-library",
+  "title": "Humanode Community Library",
+  "anchorPath": "/humanode",
+  "description": "A community library about Humanode: project cards, getting-started guides and three front pages a poll can choose between.",
+  "defaults": {
+    "contentType": "text/markdown",
+    "license": "CC0-1.0",
+    "author": "EFS contributors",
+    "redistributionStatus": "deployable",
+    "modificationStatus": "original"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "name": "README.md",
+      "title": "Humanode projects",
+      "description": "Apps, games and tools from the Humanode ecosystem, one card each."
+    },
+    {
+      "path": "botkiller.md",
+      "name": "botkiller.md",
+      "title": "BotKiller",
+      "description": "A bot-hunting arcade game with its leaderboard on Humanode."
+    },
+    {
+      "path": "biomapper.md",
+      "name": "biomapper.md",
+      "title": "Biomapper",
+      "description": "Proof that an address belongs to one unique person."
+    },
+    {
+      "path": "botbasher.md",
+      "name": "botbasher.md",
+      "title": "BotBasher",
+      "description": "A bot that lets only real, unique people into Discord servers and Telegram groups."
+    },
+    {
+      "path": "vortex.md",
+      "name": "vortex.md",
+      "title": "Vortex",
+      "description": "Humanode's governance system."
+    },
+    {
+      "path": "catacomb-crawlers.md",
+      "name": "catacomb-crawlers.md",
+      "title": "Catacomb Crawlers",
+      "description": "A mobile action roguelike from the Humanode ecosystem."
+    },
+    {
+      "path": "humanode-launcher.md",
+      "name": "humanode-launcher.md",
+      "title": "Humanode Launcher",
+      "description": "An app that installs, runs and manages a Humanode node."
+    },
+    {
+      "path": "safe-on-humanode.md",
+      "name": "safe-on-humanode.md",
+      "title": "Safe on Humanode",
+      "description": "The Safe shared wallet on Humanode."
+    },
+    {
+      "path": "explore-humanode.md",
+      "name": "explore-humanode.md",
+      "title": "Welcome to Humanode",
+      "description": "Front page: what Humanode is and what to discover in the library."
+    },
+    {
+      "path": "a-more-human-internet.md",
+      "name": "a-more-human-internet.md",
+      "title": "What if the internet belonged to people?",
+      "description": "Front page: the idea behind a library governed by unique humans."
+    },
+    {
+      "path": "build-this-with-us.md",
+      "name": "build-this-with-us.md",
+      "title": "This is your community library",
+      "description": "Front page: an invitation to contribute and to vote."
+    },
+    {
+      "path": "getting-started/README.md",
+      "name": "README.md",
+      "title": "Getting started on Humanode",
+      "description": "Short guides for a first visit, in reading order."
+    },
+    {
+      "path": "getting-started/what-this-library-is.md",
+      "name": "what-this-library-is.md",
+      "title": "What this library is",
+      "description": "What is in the library and how to take part."
+    },
+    {
+      "path": "getting-started/get-test-hmnd.md",
+      "name": "get-test-hmnd.md",
+      "title": "Get test HMND on Testnet 5",
+      "description": "How to get test tokens from the faucet and move them to the EVM side."
+    },
+    {
+      "path": "getting-started/what-biomapper-proves.md",
+      "name": "what-biomapper-proves.md",
+      "title": "What Biomapper proves",
+      "description": "What a Biomapper verification shows about an address."
+    },
+    {
+      "path": "getting-started/verify-on-testnet5.md",
+      "name": "verify-on-testnet5.md",
+      "title": "Verify yourself on Testnet 5",
+      "description": "The steps of a Biomapper verification on the test network."
+    },
+    {
+      "path": "getting-started/governance-vortex-formation.md",
+      "name": "governance-vortex-formation.md",
+      "title": "How Humanode governance works",
+      "description": "Vortex and Formation in brief."
+    }
+  ]
+}

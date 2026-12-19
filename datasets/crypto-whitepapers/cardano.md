@@ -4,9 +4,7 @@
 - **Paper:** *Ouroboros: A Provably Secure Proof-of-Stake Blockchain Protocol*
 - **Authors:** Aggelos Kiayias, Alexander Russell, Bernardo David, Roman Oliynykov
 - **Year:** 2016 (IACR ePrint 2016/889; published at CRYPTO 2017)
-- **Canonical source:** https://eprint.iacr.org/2016/889
-- **File in this folder:** `ouroboros.pdf` (the ePrint revision of 20 July 2019)
-- **Rights:** Academic preprint, freely available on the IACR Cryptology ePrint Archive (2016/889); no explicit licence stated.
+- **Read:** [the paper](https://app.efs.eth.limo/explorer/whitepapers/ouroboros.pdf)
 
 ## Summary
 
@@ -18,5 +16,5 @@ stake is honest, the protocol achieves persistence and liveness comparable to Bi
 reward scheme under which honest behaviour is an approximate Nash equilibrium.
 
 Cardano, developed by IOHK (co-founded by Charles Hoskinson), launched in September 2017 and added smart
-contracts in September 2021. This file is the underlying research paper rather than a Cardano-branded
+contracts in September 2021. Ouroboros is the research paper behind Cardano rather than a Cardano-branded
 overview.

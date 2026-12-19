@@ -9,9 +9,10 @@
     {
       "path": "README.md",
       "name": "README.md",
+      "tags": ["system"],
       "license": "CC0-1.0",
       "title": "About the games",
-      "description": "What this folder is, where to start, and how the games run on EFS.",
+      "description": "What is in the folder, where to start, each game's controls, and credits.",
       "contentType": "text/markdown"
     },
     {
@@ -165,7 +166,7 @@
       "author": "burntcustard",
       "source": "https://github.com/burntcustard/tiny-yurts",
       "modificationStatus": "sandbox-adjusted",
-      "changes": "Added a small script before the game that substitutes in-memory storage when localStorage/sessionStorage throw, so the game starts in the explorer's sandboxed iframe. Game code is unchanged; progress lasts until the page closes.",
+      "changes": "Added a small script before the game that substitutes in-memory storage when localStorage/sessionStorage throw, so the game starts in the explorer's sandboxed iframe. Game code is unchanged; progress lasts until the page closes. The upstream MIT licence text is included as an HTML comment at the top of the file.",
       "mirrors": ["https://raw.githubusercontent.com/burntcustard/tiny-yurts/main/dist/index.html"]
     },
     {
@@ -178,7 +179,7 @@
       "author": "Ariel Wexler",
       "source": "https://github.com/arikwex/infernal-sigil",
       "modificationStatus": "presentation-adjusted",
-      "changes": "Added a responsive HTML/CSS wrapper so the game canvas and start screen fit inside an EFS iframe without document scrollbars.",
+      "changes": "Added a responsive HTML/CSS wrapper so the game canvas and start screen fit inside an EFS iframe without document scrollbars. The upstream MIT licence text is included as an HTML comment at the top of the file.",
       "mirrors": ["https://raw.githubusercontent.com/arikwex/infernal-sigil/master/index.html"]
     },
     {
@@ -190,6 +191,8 @@
       "license": "MIT",
       "author": "Salvatore Previti",
       "source": "https://github.com/SalvatorePreviti/js13k-2022",
+      "modificationStatus": "licence-notice-added",
+      "changes": "The upstream MIT licence text is included as an HTML comment at the top of the file.",
       "mirrors": ["https://raw.githubusercontent.com/SalvatorePreviti/js13k-2022/master/dist/3-bundle/index.html"]
     }
   ]

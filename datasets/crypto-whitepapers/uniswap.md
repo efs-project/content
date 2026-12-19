@@ -4,11 +4,7 @@
 - **Papers:**
   - *Uniswap v2 Core*: Hayden Adams, Noah Zinsmeister, Dan Robinson. March 2020.
   - *Uniswap v3 Core*: Hayden Adams, Noah Zinsmeister, Moody Salem, River Keefer, Dan Robinson. March 2021.
-- **Canonical sources:** https://app.uniswap.org/whitepaper.pdf (v2);
-  https://app.uniswap.org/whitepaper-v3.pdf (v3)
-- **Files in this folder:** `uniswap-v2-core.pdf` and `uniswap-v3-core.pdf` (both byte-identical to the
-  uniswap.org copies)
-- **Rights:** Published openly by Uniswap Labs; neither paper states a licence.
+- **Read:** [v2 Core](https://app.efs.eth.limo/explorer/whitepapers/uniswap-v2-core.pdf) · [v3 Core](https://app.efs.eth.limo/explorer/whitepapers/uniswap-v3-core.pdf)
 
 ## Summary
 

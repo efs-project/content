@@ -4,11 +4,9 @@
 - **Paper:** *Algorand: Scaling Byzantine Agreements for Cryptocurrencies*
 - **Authors:** Yossi Gilad, Rotem Hemo, Silvio Micali, Georgios Vlachos, Nickolai Zeldovich (MIT CSAIL)
 - **Year:** 2017 (SOSP 2017; IACR ePrint 2017/454)
-- **Canonical source:** https://eprint.iacr.org/2017/454
-- **File in this folder:** `algorand.pdf` (the ePrint revision of 24 September 2017)
 - **Related work:** Jing Chen and Silvio Micali's earlier theory paper, *Algorand* (2016,
   https://arxiv.org/abs/1607.01341), introduced the underlying ideas.
-- **Rights:** Academic preprint, freely available on the IACR Cryptology ePrint Archive (2017/454); no explicit licence stated.
+- **Read:** [the paper](https://app.efs.eth.limo/explorer/whitepapers/algorand.pdf)
 
 ## Summary
 

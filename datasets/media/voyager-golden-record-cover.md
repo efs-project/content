@@ -2,14 +2,7 @@
 
 - **What:** The cover of the "Sounds of Earth" record carried by Voyager 1 and Voyager 2
 - **Date:** 1977, the year both probes launched
-- **Creator:** NASA/JPL (NASA image GPN-2000-001978)
-- **File:** `voyager-golden-record-cover.jpg`, JPEG, 1920 × 1920 px, 767,819 bytes
-- **Source:** https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg
-- **Licence:** Public domain. Commons tags it {{PD-USGov-NASA}}: a NASA work, not subject to copyright in the United States.
-
-This is the 1920-pixel rendition that Wikimedia Commons generates from the
-original upload (2215 × 2215 px, about 4 MB). It is the same public-domain
-image at a smaller size: https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg/1920px-The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg
+- **Creator:** NASA/JPL
 
 ## About
 

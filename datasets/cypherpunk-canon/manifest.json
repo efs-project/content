@@ -12,9 +12,10 @@
     {
       "path": "README.md",
       "name": "README.md",
+      "tags": ["system"],
       "contentType": "text/markdown",
       "title": "Cypherpunk Canon",
-      "description": "Overview of the shelf: what is here, what to read first, and which works are linked rather than hosted.",
+      "description": "The shelf at a glance: where to start, the classics in full, the books, and further reading.",
       "license": "CC0-1.0",
       "author": "EFS contributors",
       "source": "https://github.com/efs-project/content/tree/main/datasets/cypherpunk-canon",
@@ -46,7 +47,7 @@
       "originalYear": 1993,
       "source": "https://www.activism.net/cypherpunk/manifesto.html",
       "redistributionStatus": "deployable",
-      "modificationStatus": "verbatim"
+      "modificationStatus": "formatted"
     },
     {
       "path": "crypto-anarchist-manifesto-full.md",
@@ -61,7 +62,7 @@
       "publicationYear": 1992,
       "source": "https://www.activism.net/cypherpunk/crypto-anarchy.html",
       "redistributionStatus": "deployable",
-      "modificationStatus": "verbatim"
+      "modificationStatus": "formatted"
     },
     {
       "path": "b-money.md",
@@ -75,7 +76,7 @@
       "source": "https://www.weidai.com/bmoney.txt",
       "license": "NOASSERTION",
       "redistributionStatus": "deployable",
-      "modificationStatus": "verbatim"
+      "modificationStatus": "formatted"
     },
     {
       "path": "declaration-of-independence-of-cyberspace.md",
@@ -89,7 +90,7 @@
       "source": "https://www.eff.org/cyberspace-independence",
       "license": "NOASSERTION",
       "redistributionStatus": "deployable",
-      "modificationStatus": "verbatim"
+      "modificationStatus": "formatted"
     },
     {
       "path": "the-praxeology-of-privacy.pdf",
@@ -237,7 +238,7 @@
       "source": "https://cdn.nakamotoinstitute.org/docs/protecting-privacy-with-electronic-cash.pdf",
       "license": "NOASSERTION",
       "redistributionStatus": "deployable",
-      "modificationStatus": "verbatim"
+      "modificationStatus": "formatted"
     },
     {
       "path": "why-i-wrote-pgp.md",
@@ -252,7 +253,7 @@
       "source": "https://www.philzimmermann.com/EN/essays/WhyIWrotePGP.html",
       "license": "NOASSERTION",
       "redistributionStatus": "deployable",
-      "modificationStatus": "verbatim"
+      "modificationStatus": "formatted"
     },
     {
       "path": "definition-of-democratic-civilization-record.md",
@@ -282,7 +283,7 @@
       "source": "https://phrack.org/issues/7/hackers-manifesto.html",
       "license": "NOASSERTION",
       "redistributionStatus": "deployable",
-      "modificationStatus": "verbatim"
+      "modificationStatus": "formatted"
     },
     {
       "path": "the-cyphernomicon-record.md",
@@ -328,7 +329,7 @@
       "source": "https://web.archive.org/web/20140421063207/http://www.finney.org/~hal/beauty_ecash.html",
       "license": "NOASSERTION",
       "redistributionStatus": "deployable",
-      "modificationStatus": "verbatim"
+      "modificationStatus": "formatted"
     },
     {
       "path": "a-lodging-of-wayfaring-men-record.md",
@@ -374,7 +375,7 @@
       "source": "https://mailing-list-archive.cryptoanarchy.wiki/archive/1993/08/afd51441bdcebe887e3841a08dc769cd76f81c8291dc56525bec4c2d2368c56b",
       "license": "NOASSERTION",
       "redistributionStatus": "deployable",
-      "modificationStatus": "verbatim"
+      "modificationStatus": "formatted"
     },
     {
       "path": "measuring-freenet-in-the-wild-record.md",

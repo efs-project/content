@@ -21,10 +21,18 @@ Curator notes for this dataset. This file is not deployed (it is not in
 
 ## Full texts: sources and verification
 
-All texts were fetched on 2026-11-12. Each file is the title, an author/date
-line, the text, and a closing `*Source: ...*` line. Words, spelling and
-original typos are unchanged. Hard-wrapped plain-text sources keep their line
-breaks; Markdown joins them into paragraphs.
+All texts were fetched on 2026-11-12. Each file is the title, one italic
+author/date line, the text, and a closing `*Source: ...*` line. Words, spelling
+and original typos are unchanged.
+
+On 2026-12-14 the nine were formatted for reading: hard-wrapped lines joined
+into paragraphs, the authors' own lists and quotations marked as Markdown lists
+and quotations, runs of spaces collapsed, one head and one source line for
+all. Every letter and digit of each body was compared with the earlier file and
+is equal, in order. Two label lines moved into the head: the "Distribution
+note" label of *The Crypto Anarchist Manifesto* and the "Part of the Original
+1991 PGP User's Guide" subtitle of *Why I Wrote PGP*. The texts were not
+compared again with their sources that day.
 
 | File | Source used | Notes |
 |---|---|---|
@@ -68,6 +76,8 @@ the print.
   not established.
 - `modificationStatus: verbatim` means the work's text is unchanged; only the
   Markdown wrapper (title, author/date line, source line) is added.
+- `modificationStatus: formatted` means the words are unchanged and the layout
+  was changed for reading, as described above.
 - `aboutCard` points from a PDF to its human-readable card. Each card is also a
   manifest payload so it follows the dataset into EFS.
 - `sha256` records the retrieved binary; the seeder also computes the on-chain

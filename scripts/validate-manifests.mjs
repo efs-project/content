@@ -33,6 +33,16 @@ if (!Array.isArray(catalog.datasets)) {
   }
 }
 
+// A page drafted before an address is known says ADDRESS-MISSING in its place; it must not ship.
+for (const dir of ["root", "datasets"]) {
+  for (const rel of listFiles(path.join(repoRoot, dir))) {
+    if (!/\.(md|html)$/.test(rel)) continue;
+    if (readFileSync(path.join(repoRoot, dir, rel), "utf8").includes("ADDRESS-MISSING")) {
+      failures.push(`${dir}/${rel} still says ADDRESS-MISSING: fill in the real address first.`);
+    }
+  }
+}
+
 if (warnings.length > 0) {
   console.warn("Warnings:");
   for (const warning of warnings) console.warn(`  - ${warning}`);
@@ -73,6 +83,13 @@ function validateDataset(dataset) {
   if (!isString(manifest.description)) warnings.push(`${label}: add manifest description.`);
 
   const files = Array.isArray(manifest.files) ? manifest.files : [];
+  if (manifest.anchorPath === "/") {
+    for (const entry of files) {
+      if (isString(entry.path) && /[\\/]/.test(entry.path)) {
+        failures.push(`${label}: a root dataset holds files at the root only: ${entry.path}`);
+      }
+    }
+  }
   const seen = new Set();
   let manifestBytes = 0;
   let missingLicenseCount = 0;
@@ -112,6 +129,8 @@ function validateDataset(dataset) {
       file !== "manifest.json" &&
       file !== "ADDRESSES.md" &&
       file !== "CURATION.md" &&
+      // v2's front page for the folder (the client-v2 importer prefers it to README.md); v1 doesn't publish it.
+      (file !== "wiki.md" || listed.has(file)) &&
       (file !== "README.md" || listed.has(file)),
   );
   if (dataset.fileCount !== files.length) warnings.push(`${label}: catalog fileCount ${dataset.fileCount} differs from manifest count ${files.length}.`);
@@ -165,10 +184,11 @@ function isStringArray(value) {
 }
 
 function isSafeAnchorPath(value) {
+  // "/" is a root dataset: files at the root only (checked in validateDataset).
+  if (value === "/") return true;
   return (
     isString(value) &&
     value.startsWith("/") &&
-    value !== "/" &&
     !value.includes("//") &&
     value
       .split("/")

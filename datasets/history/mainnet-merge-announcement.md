@@ -2,14 +2,6 @@
 
 *Protocol Support Team · 24 August 2022*
 
-> **Source:** <https://blog.ethereum.org/2022/08/24/mainnet-merge-announcement>
->
-> Published on the Ethereum Foundation Blog on 24 August 2022. Converted to markdown for EFS: the author's text is unchanged, and site navigation, share buttons and footers are left out. Links are as originally published; some no longer work.
->
-> The Merge completed on 15 September 2022: [block 15,537,393](https://app.efs.eth.limo/explorer/history/last-proof-of-work-block.md) was the last proof-of-work block.
-
----
-
 ![](https://storage.googleapis.com/ethereum-hackmd/upload_fc82062a814fd40a66c7d03a522da205.jpeg)
 
 - Ethereum is moving to proof-of-stake! The transition, known as The Merge, must first be activated on the Beacon Chain with the Bellatrix upgrade. After this, the proof-of-work chain will migrate to proof-of-stake upon hitting a specific `Total Difficulty` value.
