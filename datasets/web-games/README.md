@@ -1,6 +1,6 @@
 # Games
 
-Fifteen small games that play right in the page. Open one, then click it once so it hears your
+Sixteen small games that play right in the page. Open one, then click it once so it hears your
 keyboard.
 
 ## Start with these
@@ -20,6 +20,7 @@ keyboard.
 - **Doodle Jump**: left and right.
 - **Helicopter**: hold space to climb.
 - **Missile Command**: click to fire.
+- **Lunatic Fringe**: the After Dark space game. Arrow keys to fly, space to fire, Caps Lock to pause.
 
 On a phone, try Dante, Tiny Yurts or Pong.
 
@@ -27,4 +28,5 @@ On a phone, try Dante, Tiny Yurts or Pong.
 
 Dante is by Salvatore Previti, with music by Ryan Malm. Infernal Throne is by Ariel Wexler, Tiny
 Yurts by burntcustard and Pong by Jake Gordon. All four are MIT licensed. The classics are by
-Steven Lambert and are in the public domain (CC0).
+Steven Lambert and are in the public domain (CC0). Lunatic Fringe is by James Carnley, Lucas Riutzel,
+schwal10 and other contributors, under the GNU AGPL (version 3 or later).

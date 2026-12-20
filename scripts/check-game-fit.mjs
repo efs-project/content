@@ -26,6 +26,7 @@ const games = [
   "tiny-yurts.html",
   "infernal-throne.html",
   "dante.html",
+  "lunatic-fringe.html",
 ];
 const viewports = [
   { width: 800, height: 600 },

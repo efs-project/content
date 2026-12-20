@@ -194,6 +194,18 @@
       "modificationStatus": "licence-notice-added",
       "changes": "The upstream MIT licence text is included as an HTML comment at the top of the file.",
       "mirrors": ["https://raw.githubusercontent.com/SalvatorePreviti/js13k-2022/master/dist/3-bundle/index.html"]
+    },
+    {
+      "path": "lunatic-fringe.html",
+      "name": "lunatic-fringe.html",
+      "title": "Lunatic Fringe",
+      "description": "Fly, shoot and refuel in a web remake of the After Dark space game; arrow keys, Space to fire, Caps Lock to pause.",
+      "tags": ["arcade", "space", "classic"],
+      "license": "AGPL-3.0-or-later",
+      "authors": ["James Carnley", "Lucas Riutzel", "schwal10", "Jonathan Kershaw", "Alex Yong", "jackel1138"],
+      "source": "https://github.com/jackinloadup/lunatic-fringe/tree/088445dac8df8b1343c6578237768e72c2902568",
+      "modificationStatus": "adapted",
+      "changes": "Version 4.0 built into one file by scripts/build-lunatic-fringe.mjs: the ES modules are joined in their evaluation order and every image, sound and font is inlined as a data URI. Asset paths go through a small lookup that also falls back to the other audio format. No game logic changed. The AGPL notice is at the top of the file and the full licence text at the end."
     }
   ]
 }

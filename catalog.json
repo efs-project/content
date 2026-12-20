@@ -9,10 +9,10 @@
       "path": "datasets/web-games",
       "manifest": "datasets/web-games/manifest.json",
       "anchorPath": "/games",
-      "fileCount": 16,
-      "bytes": 419016,
+      "fileCount": 17,
+      "bytes": 1837897,
       "status": "deployable",
-      "licensePosture": "CC0-1.0 and MIT; preserve in-file MIT notices",
+      "licensePosture": "CC0-1.0, MIT and AGPL-3.0-or-later; preserve in-file notices",
       "description": "Single-file HTML5 games that play in the page."
     },
     {

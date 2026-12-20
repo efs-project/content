@@ -27,12 +27,15 @@ A flat collection of **real, existing single-file HTML5 games**: each one is a w
 | Tiny Yurts | `tiny-yurts.html` | burntcustard | MIT | [repo](https://github.com/burntcustard/tiny-yurts) (js13k 2023) | cozy, sim, js13k |
 | Infernal Throne | `infernal-throne.html` | Ariel Wexler | MIT | [repo](https://github.com/arikwex/infernal-sigil) (js13k 2022) | action, platformer, js13k |
 | Dante | `dante.html` | Salvatore Previti (music: Ryan Malm) | MIT | [repo](https://github.com/SalvatorePreviti/js13k-2022) (js13k 2022 winner) | webgl, exploration, js13k |
+| Lunatic Fringe | `lunatic-fringe.html` | James Carnley, Lucas Riutzel, schwal10 and contributors | AGPL-3.0-or-later | [repo](https://github.com/jackinloadup/lunatic-fringe) (version 4.0, built into one file) | arcade, space, classic |
 
 All fifteen games were verified in a local headless Chrome smoke test: every file rendered, and the run reported zero console errors, exceptions, network failures, or external requests. Most files are kept **verbatim** from upstream; a small number have presentation-only CSS/layout adjustments so they fit cleanly inside the EFS iframe without document scrollbars. Those adjusted files are marked in `manifest.json`. The eight added straker games carry the same upstream CC0 notice used by the existing straker entries.
 
 **Pong:** Jake Gordon's Javascript Pong, combined into one file with its images and sounds inlined. Play the computer (its skill adapts to the score), two players on one keyboard, or a demo; keyboard, mouse or touch. It replaced an earlier Pong that only worked with a WebSocket server.
 
 **Tiny Yurts:** a small script before the game substitutes in-memory storage, because Web Storage throws inside the explorer's sandboxed iframe. The game code is unchanged.
+
+**Lunatic Fringe:** a web remake of the space game from Berkeley Systems' After Dark screensaver, version 4.0 of the community project. `scripts/build-lunatic-fringe.mjs` joins its ES modules and inlines every image, sound and font, so the file runs alone in the sandboxed frame; the build is byte-for-byte reproducible from the pinned commit and changes no game logic. AGPL: the file is its own complete source, and it keeps the notice at the top and the full licence text at the end. Keyboard only, so it needs a desktop. The sprites and sounds recreate the original 1991 game's; see the open question in the pull request.
 
 **Note on attribution:** CC0 is public-domain (no attribution required, but we credit anyway); MIT requires the copyright notice be preserved — each MIT game keeps its in-file notice, and a seeded copy should carry it too (e.g. as a PROPERTY or a sibling about-card).
 
